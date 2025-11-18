@@ -1,0 +1,77 @@
+body {
+    background: #f3f7ff;
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+}
+
+.dark {
+    background: #0f0f0f;
+    color: white;
+}
+
+.container {
+    width: 400px;
+    margin: auto;
+    margin-top: 40px;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.dark .container {
+    background: #1d1d1d;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+#themeBtn {
+    float: right;
+    margin-bottom: 10px;
+    padding: 5px 10px;
+}
+
+.input-area {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.input-area input, select {
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 8px;
+    border: none;
+    background: #5568fe;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+li {
+    background: #e9edff;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.income {
+    color: green;
+}
+
+.expense {
+    color: red;
+}
+
+.dark li {
+    background: #2d2d2d;
+}

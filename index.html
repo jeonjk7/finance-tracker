@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="manifest" href="manifest.json">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Finance Tracker</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js (free) -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Personal Finance Tracker</h1>
+
+        <button id="themeBtn">🌙 Dark Mode</button>
+
+        <div class="input-area">
+            <input id="desc" type="text" placeholder="Description (Food, Petrol)">
+            <input id="amount" type="number" placeholder="Amount">
+            <select id="type">
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+            <input id="date" type="date">
+            <button onclick="addTransaction()">Add</button>
+        </div>
+
+        <h2>Transaction History</h2>
+        <ul id="list"></ul>
+
+        <h2>Total Balance: ₹<span id="balance">0</span></h2>
+
+        <h2>Monthly Summary</h2>
+        <canvas id="summaryChart"></canvas>
+
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker
+      .register("service-worker.js")
+      .then((reg) => console.log("SW registered", reg.scope))
+      .catch((err) => console.log("SW failed", err));
+  });
+}
+</script>
+
+
+</body>
+</html>
